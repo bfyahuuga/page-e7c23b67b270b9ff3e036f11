@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3484adbc19aff0977695c2ca",
+  "owner": "bfyahuuga",
+  "repo": "page-e7c23b67b270b9ff3e036f11",
+  "title": "FireUnicorn",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e7c23b67b270b9ff3e036f11",
+      "a": "FireUnicorn",
+      "b": "机场官网线路发布页",
+      "entity": "FireUnicorn",
+      "brand": "FireUnicorn",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a17276992f5584d66e492874b6df349ca40672e6e96eb08887940b50169ea9a6",
+      "content": {
+        "primary_entity": "FireUnicorn",
+        "keyword1": "FireUnicorn",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据使用设备选择对应客户端，路由器与桌面端各有适配版本。",
+          "AI_CLIENTS_TITLE": "各设备客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选好套餐，按客户端文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，配置订阅",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置和套餐对比展开。基础版适合单人轻度使用，旗舰版提供 IPLC 专线与全节点流媒体解锁，团队版面向多设备高流量场景。选定套餐后，按对应客户端文档导入订阅地址即可完成配置。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。如果需要手机、电脑、平板同时使用，建议从旗舰版起步。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。按年付分别只需 ¥150/年、¥350/年、¥850/年，比月付更划算。",
+          "AI_FAQ_ANSWER_3": "在对应客户端中新建订阅，粘贴购买后获取的订阅地址，更新节点后选择延迟较低的线路连接即可。不同客户端操作路径略有差异，可参考客户端自带文档。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供全节点原生流媒体解锁与 IPLC 专线游戏加速优化，团队版配备 VIP 专属高带宽节点。基础版解锁基础流媒体，适合日常浏览与轻度视频。",
+          "AI_FAQ_ANSWER_5": "月付与年付均可选择，年付价格更低。订阅周期到期后按需续费，套餐升级可联系工单或专属客户经理处理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "不同套餐的流量与价格有什么区别？",
+          "AI_FAQ_QUESTION_3": "订阅地址应该如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "流媒体和游戏加速适合选哪个套餐？",
+          "AI_FAQ_QUESTION_5": "套餐可以按月付还是按年付？",
+          "AI_FAQ_TITLE": "常见问题解答",
+          "AI_FEATURES_INTRO": "基础版、旗舰版与团队版覆盖不同设备数量与流量场景。",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合单人日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备在线，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备在线，配 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "入门选择",
+          "AI_FEATURE_TITLE_2": "进阶体验",
+          "AI_FEATURE_TITLE_3": "多设备共享",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，三个步骤即可上手。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "FireUnicorn 提供基础版、旗舰版与团队版三档套餐，覆盖不同流量与设备数量需求。旗舰版搭载 IPLC 专线优化游戏加速，团队版支持 20 台设备同时在线，适合多终端场景。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备需求",
+          "AI_HIGHLIGHT_1": "基础版 3 台设备在线",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备共享",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备，配 VIP 高带宽节点。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本，查看套餐对应的在线设备数与线路类型是否满足使用场景。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅地址，更新节点后选择低延迟线路连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "FireUnicorn 套餐速览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jl36we.cn",
+    "host": "jl36we.cn"
+  },
+  "file_hashes": {
+    "index.html": "cd5b48210bf8b0a20dc4435d0b5dfc322666ba4b09770ce8d057072ed5b9e1a9",
+    "sitemap.xml": "b20bb7fd6494d24441b685450c60e3a6efd680bc5f929a80d17f9fb84b154c80",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "27940d179bb5404d2be4bdd16986498f1186bf93a19683ab7d7aae25ddfec658",
+    "robots.txt": "21d6407c9fac0843271490a46da643b6642242e68d2ebd6f53157c8b14c08488",
+    "607cbe50ac0b21d46eaac3d6e1a4c176.txt": "73c39c8d192f27487a93c60a48025a120973f2b2ee8a030315c232543b7f7eb5"
+  },
+  "revision": "2931432a4928f483d7b33fb6bfb3ed6d81d6b5487c471465de8f1fdb7ca55053"
+}

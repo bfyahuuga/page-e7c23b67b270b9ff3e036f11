@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jl36we.cn/sitemap.xml
